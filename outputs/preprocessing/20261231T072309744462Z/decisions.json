@@ -1,0 +1,52 @@
+{
+  "source": "72ff861298b59a408f3504b6e289d40c83771857680e479f43ff5f72be9f4f4b",
+  "source_check": "",
+  "review": "",
+  "approved_by": [],
+  "seed": 42,
+  "pairs": [
+    [
+      "Age",
+      "age_category"
+    ],
+    [
+      "BMI",
+      "BMI_cat"
+    ],
+    [
+      "FES_I",
+      "FES_category"
+    ],
+    [
+      "HBA1C",
+      "HBA1C_category"
+    ],
+    [
+      "Muscle_strength",
+      "musclestrength_CAT"
+    ],
+    [
+      "TUG",
+      "TUG_category"
+    ]
+  ],
+  "blocks": [
+    "Document meaning for CTSIB_TOT",
+    "Document meaning for DPN_level",
+    "Document meaning for Duration_DM",
+    "Document meaning for Muscle_strength",
+    "Document meaning for condition_1",
+    "Document meaning for condition_2",
+    "Document meaning for condition_3",
+    "Document meaning for condition_4",
+    "Document meaning for pain_NRS",
+    "Document meaning for score_acuit",
+    "Document source and quality review",
+    "Team approval pending"
+  ],
+  "leakage": {
+    "Numb_falling": "history review",
+    "number_fallCAT": "target"
+  },
+  "status": "REVIEW"
+}
