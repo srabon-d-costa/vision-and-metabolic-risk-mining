@@ -1,0 +1,16 @@
+412 records, 32 fields. 112 review flags across 90 rows.
+Code 2 accounts for 72.09% of all rows. The smallest observed class has 33 records. Report per-class recall and macro-F1 alongside accuracy.
+acuity_category has 2 displayed or recorded levels. The most common is 1 (259 rows).
+HBA1C has median 7.70 and middle 50% from 6.57 to 9.20.
+HBA1C_category has 2 displayed or recorded levels. The most common is 2 (309 rows).
+BMI has median 24.80 and middle 50% from 23.40 to 25.80.
+BMI_cat has 4 displayed or recorded levels. The most common is 2 (226 rows).
+pain_NRS has median 6.00 and middle 50% from 5.00 to 7.00.
+DPN_level has median 2.00 and middle 50% from 1.00 to 3.00.
+FES_I has median 11.00 and middle 50% from 9.00 to 15.00.
+Muscle_strength has median 15.28 and middle 50% from 13.24 to 17.06.
+112 measurements cross the IQR fences across 13 checked fields. No rows were removed.
+Numb_falling has 4 of 4 levels linked to just one target code. Excluded pending review.
+Source comparison — Matched
+Plan checks to revisit — []
+Verify codes, units, timing and potential IDs. Resolve duplicate groups and unusual measurements.

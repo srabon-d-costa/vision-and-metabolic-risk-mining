@@ -1,0 +1,60 @@
+{
+  "doi": "10.17632/kfk222ctwc.1",
+  "version": 1,
+  "published": "2026-01-21",
+  "licence": "CC BY 4.0",
+  "workbook": "data\\raw\\Vision_Metabolic_Dataset.xlsx",
+  "sha256": "72ff861298b59a408f3504b6e289d40c83771857680e479f43ff5f72be9f4f4b",
+  "sheets": [
+    "Sheet1"
+  ],
+  "sheet": "Sheet1",
+  "target": "number_fallCAT",
+  "comparison": "Matched",
+  "sav_sha256": "0c61f82b42eb54e84d0428b3bfbb7ad5b57f164cacccfa2b0f71436e58171759",
+  "sav_shape": [
+    412,
+    32
+  ],
+  "sav_path": "data\\raw\\DATA KUANTITATIF.sav",
+  "differences": {
+    "Age": 0,
+    "Gender": 0,
+    "FES_I": 0,
+    "Duration_DM": 0,
+    "HBA1C": 0,
+    "BMI": 0,
+    "BMI_cat": 0,
+    "HT_status": 0,
+    "Numb_falling": 0,
+    "pain_NRS": 0,
+    "DPN_level": 0,
+    "score_acuit": 0,
+    "VD": 0,
+    "Muscle_strength": 0,
+    "TUG": 0,
+    "CTSIB_TOT": 0,
+    "condition_1": 0,
+    "condition_2": 0,
+    "condition_3": 0,
+    "condition_4": 0,
+    "DPN_category": 0,
+    "acuity_category": 0,
+    "TUG_category": 0,
+    "FES_category": 0,
+    "HBA1C_category": 0,
+    "age_category": 0,
+    "duration_category": 0,
+    "number_fallCAT": 0,
+    "pain_CAT": 0,
+    "musclestrength_CAT": 0,
+    "FES_14": 0,
+    "CTSIB_81second": 0
+  },
+  "plan_match": true,
+  "audit_files": {
+    "data_dictionary.csv": "538d7dc0dcc11ecda3d9619290076fdf355faf2386b7aa2c424765a120e79ae4",
+    "quality_audit.csv": "334299647f8d71167bc9d15ab5919008e21d844b1cfd1927343451c52d3bfc3a",
+    "review_rows.csv": "b6e93704cfb44c3ba16ae7e25244b835b5c599a01cc916325e2e33907d46b99f"
+  }
+}
