@@ -1,0 +1,9 @@
+check,decision
+Source,Excel and SPSS values matched. Original row order preserved.
+Quality,No missing cells or exact source duplicates. Retained 112 IQR flags across 90 rows.
+Leakage,Removed Numb_falling because its values directly reproduce number_fallCAT.
+Balance,"Excluded total, four conditions and binary category. 75 totals differ from the sum by more than 0.02 after rounding."
+Selection,Removed five undocumented raw scales and the redundant FES_14 field. Source categories retained.
+Representation,Five numeric/category pairs retained in the shared table. Select one per method.
+Preparation,"No splitting, encoding, standardisation, imputation or resampling in shared preprocessing."
+Interpretation,Verify assessment timing and derived category definitions before substantive conclusions.

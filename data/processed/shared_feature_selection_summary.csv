@@ -1,0 +1,33 @@
+field,retained,association,classification,clustering,reason
+Age,True,omit,numeric,numeric,Preserve numeric variation for modelling and clustering.
+Gender,True,antecedent,categorical,categorical,Shared source category with SPSS labels.
+FES_I,True,omit,numeric,numeric,Preserve numeric variation for modelling and clustering.
+Duration_DM,False,omit,omit,omit,Raw unit or scale unresolved. Use source category.
+HBA1C,True,omit,numeric,numeric,Preserve numeric variation for modelling and clustering.
+BMI,True,omit,numeric,numeric,Preserve numeric variation for modelling and clustering.
+BMI_cat,True,antecedent,omit,omit,Use source category for transaction items.
+HT_status,True,antecedent,categorical,categorical,Shared source category with SPSS labels.
+Numb_falling,False,omit,omit,omit,Fall count determines the recorded target in all rows.
+pain_NRS,False,omit,omit,omit,Raw unit or scale unresolved. Use source category.
+DPN_level,False,omit,omit,omit,Raw unit or scale unresolved. Use source category.
+score_acuit,False,omit,omit,omit,Raw unit or scale unresolved. Use source category.
+VD,True,antecedent,categorical,categorical,Shared source category with SPSS labels.
+Muscle_strength,False,omit,omit,omit,Raw unit or scale unresolved. Use source category.
+TUG,True,omit,numeric,numeric,Preserve numeric variation for modelling and clustering.
+CTSIB_TOT,False,omit,omit,omit,Balance scoring formula requires verification.
+condition_1,False,omit,omit,omit,Balance scoring formula requires verification.
+condition_2,False,omit,omit,omit,Balance scoring formula requires verification.
+condition_3,False,omit,omit,omit,Balance scoring formula requires verification.
+condition_4,False,omit,omit,omit,Balance scoring formula requires verification.
+DPN_category,True,antecedent,categorical,categorical,Shared source category with SPSS labels.
+acuity_category,True,antecedent,categorical,categorical,Shared source category with SPSS labels.
+TUG_category,True,antecedent,omit,omit,Use source category for transaction items.
+FES_category,True,antecedent,omit,omit,Use source category for transaction items.
+HBA1C_category,True,antecedent,omit,omit,Use source category for transaction items.
+age_category,True,antecedent,omit,omit,Use source category for transaction items.
+duration_category,True,antecedent,categorical,categorical,Shared source category with SPSS labels.
+number_fallCAT,True,consequent,target,profile only,Outcome only. Exclude from predictors and clustering inputs.
+pain_CAT,True,antecedent,categorical,categorical,Shared source category with SPSS labels.
+musclestrength_CAT,True,antecedent,categorical,categorical,Shared source category with SPSS labels.
+FES_14,False,omit,omit,omit,Redundant threshold for FES_I.
+CTSIB_81second,False,omit,omit,omit,Balance scoring formula requires verification.
