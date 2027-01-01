@@ -1,0 +1,153 @@
+{
+  "target": "number_fallCAT",
+  "association": [
+    "Gender",
+    "BMI_cat",
+    "HT_status",
+    "VD",
+    "DPN_category",
+    "acuity_category",
+    "TUG_category",
+    "FES_category",
+    "HBA1C_category",
+    "age_category",
+    "duration_category",
+    "pain_CAT",
+    "musclestrength_CAT"
+  ],
+  "classification": [
+    "Gender",
+    "BMI",
+    "HT_status",
+    "VD",
+    "DPN_category",
+    "acuity_category",
+    "TUG",
+    "FES_I",
+    "HBA1C",
+    "Age",
+    "duration_category",
+    "pain_CAT",
+    "musclestrength_CAT"
+  ],
+  "clustering": [
+    "Gender",
+    "BMI",
+    "HT_status",
+    "VD",
+    "DPN_category",
+    "acuity_category",
+    "TUG",
+    "FES_I",
+    "HBA1C",
+    "Age",
+    "duration_category",
+    "pain_CAT",
+    "musclestrength_CAT"
+  ],
+  "numeric": [
+    "Age",
+    "BMI",
+    "TUG",
+    "FES_I",
+    "HBA1C"
+  ],
+  "categorical": [
+    "Gender",
+    "HT_status",
+    "VD",
+    "DPN_category",
+    "acuity_category",
+    "duration_category",
+    "pain_CAT",
+    "musclestrength_CAT"
+  ],
+  "labels": {
+    "Gender": {
+      "1": "Male",
+      "2": "Female"
+    },
+    "BMI_cat": {
+      "1": "Underweight",
+      "2": "Normal",
+      "3": "Overweight",
+      "4": "Obesity"
+    },
+    "HT_status": {
+      "1": "HT",
+      "2": "Non HT"
+    },
+    "VD": {
+      "1": "with VD",
+      "2": "without VD"
+    },
+    "DPN_category": {
+      "1": "Negative",
+      "2": "Positive"
+    },
+    "acuity_category": {
+      "1": "Normal",
+      "2": "Low acuity"
+    },
+    "TUG_category": {
+      "1": "Low risk to fall",
+      "2": "High risk to fall"
+    },
+    "FES_category": {
+      "1": "Low to fall",
+      "2": "Moderate to fall",
+      "3": "high to fall"
+    },
+    "HBA1C_category": {
+      "1": "low",
+      "2": "high"
+    },
+    "age_category": {
+      "1": "elderly",
+      "2": "old"
+    },
+    "duration_category": {
+      "1": "5-10",
+      "2": ">10"
+    },
+    "pain_CAT": {
+      "1": "mild pain",
+      "2": "moderate pain",
+      "3": "severe pain"
+    },
+    "musclestrength_CAT": {
+      "1": "Low risk to fall",
+      "2": "high risk to fall"
+    },
+    "number_fallCAT": {
+      "1": "No fall",
+      "2": "once",
+      "3": "2 or more"
+    }
+  },
+  "source_sha256": "72ff861298b59a408f3504b6e289d40c83771857680e479f43ff5f72be9f4f4b",
+  "source_doi": "10.17632/kfk222ctwc.1",
+  "rows": 412,
+  "columns": [
+    "Age",
+    "Gender",
+    "FES_I",
+    "HBA1C",
+    "BMI",
+    "BMI_cat",
+    "HT_status",
+    "VD",
+    "TUG",
+    "DPN_category",
+    "acuity_category",
+    "TUG_category",
+    "FES_category",
+    "HBA1C_category",
+    "age_category",
+    "duration_category",
+    "pain_CAT",
+    "musclestrength_CAT",
+    "number_fallCAT"
+  ],
+  "dataset_sha256": "db1e1c5a11e9d11f1132e1dc79622241b9b6ca8aed28a1ac8e564bf46aeb2c9b"
+}
