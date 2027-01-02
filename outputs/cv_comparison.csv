@@ -1,0 +1,5 @@
+Model,CV Macro-F1 mean,CV Macro-F1 std,CV Accuracy,CV Weighted-F1,Best parameters
+Gaussian Naive Bayes,0.5875899692065081,0.058700740815100516,0.7174358974358974,0.7085389772889129,{'model__var_smoothing': 0.1}
+Decision Tree,0.5262130449042531,0.07304841588177802,0.6777622377622377,0.6732250156183948,"{'model__class_weight': None, 'model__criterion': 'gini', 'model__max_depth': None, 'model__min_samples_leaf': 1}"
+KNN,0.515620761481407,0.10011266838304027,0.7052680652680652,0.6877127303417082,"{'model__n_neighbors': 3, 'model__weights': 'distance'}"
+Majority baseline,0.279147536984053,0.001558092472373736,0.7203729603729604,0.6033033097937616,most_frequent

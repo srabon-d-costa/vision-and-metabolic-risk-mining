@@ -1,0 +1,9 @@
+Dataset: 412 records, 13 approved predictors; 329 training, 83 test.
+Class counts: [33, 297, 82] (codes 1, 2, 3).
+Training CV selection: Gaussian Naive Bayes, macro-F1 0.5876.
+Selected parameters: {'model__var_smoothing': 0.1}.
+Held-out: accuracy 0.8193, macro-F1 0.7155, weighted-F1 0.8117, macro OvR AUC 0.9002.
+Baseline test accuracy 0.7229, macro-F1 0.2797.
+CV-selected model test recall (classes 1, 2, 3): [0.7143, 0.9167, 0.5].
+Highest observed test macro-F1 (descriptive only): Gaussian Naive Bayes (0.7155).
+Limitations: imbalanced small sample, limited minority test cases, no external validation, unresolved assessment timing; GaussianNB uses approximate likelihoods.

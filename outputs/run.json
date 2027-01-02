@@ -1,0 +1,68 @@
+{
+  "dataset_sha256": "db1e1c5a11e9d11f1132e1dc79622241b9b6ca8aed28a1ac8e564bf46aeb2c9b",
+  "dataset_doi": "10.17632/kfk222ctwc.1",
+  "features": [
+    "Age",
+    "BMI",
+    "TUG",
+    "FES_I",
+    "HBA1C",
+    "Gender",
+    "HT_status",
+    "VD",
+    "DPN_category",
+    "acuity_category",
+    "duration_category",
+    "pain_CAT",
+    "musclestrength_CAT"
+  ],
+  "numeric": [
+    "Age",
+    "BMI",
+    "TUG",
+    "FES_I",
+    "HBA1C"
+  ],
+  "categorical": [
+    "Gender",
+    "HT_status",
+    "VD",
+    "DPN_category",
+    "acuity_category",
+    "duration_category",
+    "pain_CAT",
+    "musclestrength_CAT"
+  ],
+  "target": "number_fallCAT",
+  "class_labels": {
+    "1": "1: No fall",
+    "2": "2: Once",
+    "3": "3: Two or more"
+  },
+  "split_seed": 42,
+  "test_size": 0.2,
+  "cv_folds": 5,
+  "selection_metric": "macro-F1",
+  "cv_selected_model": "Gaussian Naive Bayes",
+  "best_params": {
+    "KNN": {
+      "model__n_neighbors": 3,
+      "model__weights": "distance"
+    },
+    "Gaussian Naive Bayes": {
+      "model__var_smoothing": 0.1
+    },
+    "Decision Tree": {
+      "model__class_weight": null,
+      "model__criterion": "gini",
+      "model__max_depth": null,
+      "model__min_samples_leaf": 1
+    }
+  },
+  "versions": {
+    "python": "3.12.16",
+    "pandas": "2.2.3",
+    "sklearn": "1.8.0",
+    "numpy": "2.3.5"
+  }
+}
