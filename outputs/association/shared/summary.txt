@@ -1,0 +1,4 @@
+EXPLORATORY | 412 records and 13 antecedent fields.
+At 5% support and 60% confidence, 402 retained rules cover 1 of 3 outcome categories.
+At 3% support and the same confidence, 456 rules cover 2 categories.
+Both algorithms matched on all tested settings. Counts describe overlapping rules, not independent observations.

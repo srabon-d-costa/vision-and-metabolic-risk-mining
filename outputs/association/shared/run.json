@@ -1,0 +1,31 @@
+{
+  "mode": "exploratory",
+  "dataset_sha256": "db1e1c5a11e9d11f1132e1dc79622241b9b6ca8aed28a1ac8e564bf46aeb2c9b",
+  "features": [
+    "Gender",
+    "BMI_cat",
+    "HT_status",
+    "VD",
+    "DPN_category",
+    "acuity_category",
+    "TUG_category",
+    "FES_category",
+    "HBA1C_category",
+    "age_category",
+    "duration_category",
+    "pain_CAT",
+    "musclestrength_CAT"
+  ],
+  "supports": [
+    0.03,
+    0.05,
+    0.1
+  ],
+  "confidences": [
+    0.5,
+    0.6,
+    0.7
+  ],
+  "max_items": 4,
+  "mlxtend": "0.25.0"
+}
